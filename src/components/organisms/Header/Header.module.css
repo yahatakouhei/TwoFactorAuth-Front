@@ -1,0 +1,8 @@
+/* ヘッダー全体のスタイル */
+.header {
+  width: 100%;
+  background-color: #ffffff; /* 背景: 白 */
+  border-bottom: 1px solid #eaeaea; /* 下枠線 */
+  padding: 1rem 2rem; /* 上下1rem(16px), 左右2rem(32px)の余白 */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* 薄い影 */
+}

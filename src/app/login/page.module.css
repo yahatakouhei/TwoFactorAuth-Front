@@ -1,0 +1,33 @@
+/* <main> タグの代わりに <div className={styles.main}> が
+  レイアウトを担当します。
+  (globals.cssの 'main { flex-grow: 1; }' の指定が効くように、
+  layout.tsx の <main> の直下に配置されます)
+*/
+.main {
+  /* 親(main)の高さ全体に広がる */
+  height: 100%; 
+  /* flexを使って、中のカードを上下左右中央に配置 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* カードが端にくっつかないよう、ページ全体に余白 */
+  padding: 2rem; 
+}
+
+/* 「白いカード」のスタイル */
+.card {
+  background-color: #ffffff;
+  border-radius: 8px; /* 角丸 */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* 影 */
+  padding: 2.5rem; /* カード内の余白 (40px) */
+  width: 100%; /* 幅は100% */
+  max-width: 450px; /* ただし最大幅は450pxまで */
+}
+
+/* ログインタイトル */
+.title {
+  text-align: center;
+  font-size: 2rem; /* 32px */
+  font-weight: bold;
+  margin-bottom: 2rem; /* タイトルの下の余白 */
+}

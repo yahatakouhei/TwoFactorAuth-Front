@@ -1,0 +1,8 @@
+.footer {
+  width: 100%;
+  background-color: #fafafa; /* 背景色: ヘッダーより少し暗い白 */
+  border-top: 1px solid #eaeaea; /* 上枠線 */
+  padding: 2rem; /* 上下左右 2rem(32px)の余白 */
+  text-align: center; /* 文字を中央揃え */
+  color: #555; /* 文字色: やや薄い黒 */
+}

@@ -1,0 +1,24 @@
+.form {
+    /* フォーム内の要素を縦に並べる */
+    display: flex;
+    flex-direction: column;
+    /* 要素間のスペース */
+    gap: 1.5rem;
+    /* 24px */
+}
+
+.fieldGroup {
+    /* ラベルとインプットのセット */
+    display: flex;
+    flex-direction: column;
+    /* ラベルとインプット間のスペース */
+    gap: 0.5rem;
+    /* 8px */
+}
+
+.label {
+    font-size: 0.875rem;
+    /* 14px */
+    font-weight: 500;
+    color: #333;
+}

@@ -1,0 +1,36 @@
+body,
+html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #111; /* 文字色を黒に */
+  background-color: #f9f9f9; /* 背景色を薄いグレーに */
+}
+
+body {
+  display: flex;
+  flex-direction: column; /* 子要素 (Header, main, Footer) を縦に並べる */
+  min-height: 100vh; /* 最低でも画面の高さ100%にする */
+}
+
+main {
+  flex-grow: 1; /* メインコンテンツが残りのスペースをすべて埋める */
+}
+
+/* リンクのデフォルトスタイルをリセット */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* h1, p などの基本的なマージンをリセット */
+h1, h2, h3, h4, h5, h6, p {
+  margin: 0;
+}
+
+/* paddingやborderを幅計算に含める */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
