@@ -6,6 +6,10 @@
     gap: 1.5rem;
     /* 24px */
 }
+/* ログインボタンとパスワードの間に余白を追加 */
+.form>button {
+    margin-top: 0.5rem;
+}
 
 .fieldGroup {
     /* ラベルとインプットのセット */

@@ -1,0 +1,26 @@
+/* ページ全体を中央揃えにする */
+.main {
+  height: 100%; /* 親(main)の高さ全体に広がる */
+  display: flex;
+  align-items: center; /* 上下中央揃え */
+  justify-content: center; /* 左右中央揃え */
+  padding: 2rem; /* 画面端の余白 */
+}
+
+/* 白いカード本体 */
+.card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 450px; /* PCでも広がりすぎないように */
+}
+
+/* カードのタイトル */
+.title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}

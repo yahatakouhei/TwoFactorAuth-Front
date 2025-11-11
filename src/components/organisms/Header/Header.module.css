@@ -5,4 +5,24 @@
   border-bottom: 1px solid #eaeaea; /* 下枠線 */
   padding: 1rem 2rem; /* 上下1rem(16px), 左右2rem(32px)の余白 */
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* 薄い影 */
+  display: flex; /* Flexboxを有効化 */
+  justify-content: space-between; /* 子要素を両端に配置 */
+  align-items: center; /* 子要素を上下中央に揃える */
+}
+
+/* ログインボタンのスタイル */
+.logoutButton {
+  background-color: #f4f4f4; /* 背景色 */
+  border: 1px solid #ccc;
+  color: #333;
+  padding: 0.5rem 1rem; /* 8px 16px */
+  border-radius: 4px;
+  font-size: 0.875rem; /* 14px */
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.logoutButton:hover {
+  background-color: #e9e9e9;
 }
